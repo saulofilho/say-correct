@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SayCorrect — English Pronunciation</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+  <header>
+    <h1>SayCorrect</h1>
+    <h2>
+      The fastest way to get precise English pronunciation in IPA — instantly and reliably.
+    </h2>
+  </header>
+
+  <main>
+    <form id="pron-form" class="card">
+      <label for="text-input">Enter any English word or phrase</label>
+      <input id="text-input" type="text" placeholder="Ex.: through, choir, Worcestershire" required />
+
+      <button type="submit" id="send-btn">Get Pronunciation</button>
+    </form>
+
+    <section id="result" class="hidden card result-card">
+      <pre id="output"></pre>
+    </section>
+
+    <section id="error" class="hidden error"></section>
+  </main>
+
+  <footer>
+    <p>Made with ♥ — SayCorrect</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
